@@ -4,13 +4,18 @@
 
 ### [깃 블로그](https://jyjnote.github.io/)
 
-</div>
-
 <div align="center">
 
 ## 𝓘𝓷𝓽𝓮𝓻𝓮𝓼𝓽𝓮𝓭 𝓕𝓲𝓮𝓵𝓭𝓼
 
 𝐼 𝒶𝓂 𝒽𝒾𝑔𝒽𝓁𝓎 𝒾𝓃𝓉𝑒𝓇𝑒𝓈𝓉𝑒𝒹 𝒾𝓃 𝐹𝒾𝓃𝒶𝓃𝒸𝒾𝒶𝓁 𝒫𝓇𝑜𝒹𝓊𝒸𝓉𝓈, 𝐹𝒾𝓃𝒶𝓃𝒸𝒾𝒶𝓁 𝒜𝑔𝓇𝑒𝑒𝓂𝑒𝓃𝓉𝓈, 𝒶𝓃𝒹 𝐹𝒾𝓃𝒶𝓃𝒸𝒾𝒶𝓁 𝐼𝒯 𝒮𝑜𝓁𝓊𝓉𝒾𝑜𝓃𝓈.
+
+## 𝓔𝓭𝓾𝓬𝓪𝓽𝓲𝓸𝓷
+
+| University | Major | GPA |
+|:---|:---|:---:|
+| Chonnam National University | Statistics | 3.90 / 4.50 |
+| Chosun University | Computer Engineering | 3.42 / 4.50 |
 
 </div>
 
